@@ -1,15 +1,15 @@
 Welcome to the AVL-puu wiki!
 
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+     using System;
+     using System.Collections.Generic;
+     using System.Linq;
+     using System.Text;
+     using System.Threading.Tasks;
 
-namespace ConsoleApplication5
-{
-    class Program
+      namespace ConsoleApplication5
     {
+      class Program
+      {
         static void Main(string[] args)
         {
             AVL tree = new AVL();
@@ -27,9 +27,9 @@ namespace ConsoleApplication5
             tree.Delete(7);
             tree.DisplayTree();
         }
-    }
-    class AVL
-    {
+       }
+        class AVL
+        {
         class Node
         {
             public int data;
